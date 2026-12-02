@@ -1,0 +1,48 @@
+========================================================================
+TASKPULSE PRODUCTIVITY ANALYTICS REPORT
+Reference Date: 2026-12-02
+========================================================================
+
+1. KEY PERFORMANCE INDICATORS (KPIs)
+----------------------------------------
+  Total Tasks            : 25
+  Completed              : 17 (68.0%)
+  In Progress            : 3
+  Pending                : 4
+  Cancelled              : 1
+  Overdue Active Tasks   : 2
+  On-Time Completion Rate: 82.3%
+  Total Estimated Hours  : 59.00 h
+  Total Actual Hours     : 51.15 h
+  Avg Estimation Variance: +0.20 h (actual - estimated)
+  Mean Urgency Score     : 88.0
+
+2. CATEGORY BREAKDOWN
+----------------------------------------
+          total_tasks  completed  overdue  est_hours  act_hours  completion_rate_pct
+category                                                                            
+Work                4          3        0       11.0       9.75                 75.0
+Study               4          3        1        8.5       7.00                 75.0
+Project             8          6        0       28.0      27.50                 75.0
+Health              3          2        0        3.5       2.40                 66.7
+Finance             3          2        1        4.5       3.25                 66.7
+Personal            3          1        0        3.5       1.25                 33.3
+
+3. PRIORITY BREAKDOWN
+----------------------------------------
+          total_tasks  completed  overdue  est_hours  act_hours  completion_rate_pct
+priority                                                                            
+Low                 3          1        0        3.5       1.25                 33.3
+Medium              6          4        1       10.0       7.15                 66.7
+High               11          9        0       27.5      26.75                 81.8
+Critical            5          3        1       18.0      16.00                 60.0
+
+4. ACTIONABLE PRODUCTIVITY INSIGHTS
+----------------------------------------
+  1. Overall completion stands at 68.0% (17/25 tasks), with 82.3% of completed tasks finished on or before deadline.
+  2. Attention needed: 2 active task(s) are overdue (TSK-018, TSK-020). Prioritize high-urgency items first.
+  3. Strongest execution is in 'Work' (75.0% completed), while 'Personal' has the lowest completion rate (33.3%).
+  4. Time estimation is well-calibrated (average variance: +0.20h).
+  5. Peak completion day was 2026-11-22 with 2 task(s) completed.
+  6. 4 High/Critical priority task(s) remain open and account for 11.0 estimated hours.
+========================================================================

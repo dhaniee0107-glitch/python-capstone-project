@@ -1,0 +1,139 @@
+﻿Loaded 0 task(s) from 'C:\Users\Admin\AppData\Local\Temp\err_trace_tasks.json'.
+
+======================================================
+  TASKPULSE - Integrated Productivity Management System
+======================================================
+  1. Add New Task
+  2. Display All Tasks
+  3. Search / Filter Tasks
+  4. Update Task / Mark Completed
+  5. Delete Task
+  6. Run Productivity Analytics & Insights (Pandas)
+  7. Generate Visual Charts (Matplotlib)
+  8. Export CSV / Load Sample Dataset
+  0. Save & Exit
+------------------------------------------------------
+Select an option (0-8): [Error] Invalid menu choice '99'. Enter a number 0-8.
+
+======================================================
+  TASKPULSE - Integrated Productivity Management System
+======================================================
+  1. Add New Task
+  2. Display All Tasks
+  3. Search / Filter Tasks
+  4. Update Task / Mark Completed
+  5. Delete Task
+  6. Run Productivity Analytics & Insights (Pandas)
+  7. Generate Visual Charts (Matplotlib)
+  8. Export CSV / Load Sample Dataset
+  0. Save & Exit
+------------------------------------------------------
+Select an option (0-8): 
+--- Add New Task ---
+Title (3-120 chars): [Handled Error] Title must be at least 3 characters long.
+
+======================================================
+  TASKPULSE - Integrated Productivity Management System
+======================================================
+  1. Add New Task
+  2. Display All Tasks
+  3. Search / Filter Tasks
+  4. Update Task / Mark Completed
+  5. Delete Task
+  6. Run Productivity Analytics & Insights (Pandas)
+  7. Generate Visual Charts (Matplotlib)
+  8. Export CSV / Load Sample Dataset
+  0. Save & Exit
+------------------------------------------------------
+Select an option (0-8): 
+--- Add New Task ---
+Title (3-120 chars): Description (optional) []: Categories: Work, Study, Project, Health, Finance, Personal
+Category [Work]: Priorities: Low, Medium, High, Critical
+Priority [Medium]: Due Date (YYYY-MM-DD) [2026-12-02]: Estimated Hours (0.25-200) [2.0]: Tags (comma/semicolon separated, optional) []: [Handled Error] Invalid category 'InvalidCat'. Allowed values: Work, Study, Project, Health, Finance, Personal.
+
+======================================================
+  TASKPULSE - Integrated Productivity Management System
+======================================================
+  1. Add New Task
+  2. Display All Tasks
+  3. Search / Filter Tasks
+  4. Update Task / Mark Completed
+  5. Delete Task
+  6. Run Productivity Analytics & Insights (Pandas)
+  7. Generate Visual Charts (Matplotlib)
+  8. Export CSV / Load Sample Dataset
+  0. Save & Exit
+------------------------------------------------------
+Select an option (0-8): 
+--- Add New Task ---
+Title (3-120 chars): Description (optional) []: Categories: Work, Study, Project, Health, Finance, Personal
+Category [Work]: Priorities: Low, Medium, High, Critical
+Priority [Medium]: Due Date (YYYY-MM-DD) [2026-12-02]: [Handled Error] Invalid calendar due_date '2026-02-30': day is out of range for month.
+
+======================================================
+  TASKPULSE - Integrated Productivity Management System
+======================================================
+  1. Add New Task
+  2. Display All Tasks
+  3. Search / Filter Tasks
+  4. Update Task / Mark Completed
+  5. Delete Task
+  6. Run Productivity Analytics & Insights (Pandas)
+  7. Generate Visual Charts (Matplotlib)
+  8. Export CSV / Load Sample Dataset
+  0. Save & Exit
+------------------------------------------------------
+Select an option (0-8): 
+--- Add New Task ---
+Title (3-120 chars): Description (optional) []: Categories: Work, Study, Project, Health, Finance, Personal
+Category [Work]: Priorities: Low, Medium, High, Critical
+Priority [Medium]: Due Date (YYYY-MM-DD) [2026-12-02]: Estimated Hours (0.25-200) [2.0]: [Handled Error] estimated_hours must be between 0.25 and 200.0 (got 0.1).
+
+======================================================
+  TASKPULSE - Integrated Productivity Management System
+======================================================
+  1. Add New Task
+  2. Display All Tasks
+  3. Search / Filter Tasks
+  4. Update Task / Mark Completed
+  5. Delete Task
+  6. Run Productivity Analytics & Insights (Pandas)
+  7. Generate Visual Charts (Matplotlib)
+  8. Export CSV / Load Sample Dataset
+  0. Save & Exit
+------------------------------------------------------
+Select an option (0-8): 
+--- Delete Task ---
+Task ID to delete (e.g. TSK-001): [Handled Error] Task 'TSK-999' was not found.
+
+======================================================
+  TASKPULSE - Integrated Productivity Management System
+======================================================
+  1. Add New Task
+  2. Display All Tasks
+  3. Search / Filter Tasks
+  4. Update Task / Mark Completed
+  5. Delete Task
+  6. Run Productivity Analytics & Insights (Pandas)
+  7. Generate Visual Charts (Matplotlib)
+  8. Export CSV / Load Sample Dataset
+  0. Save & Exit
+------------------------------------------------------
+Select an option (0-8): 
+--- Display All Tasks ---
+Sort by (urgency / due_date / id / status) [urgency]: [Handled Error] Invalid sort_by 'invalid_sort'. Choose from: urgency, due_date, id, status.
+
+======================================================
+  TASKPULSE - Integrated Productivity Management System
+======================================================
+  1. Add New Task
+  2. Display All Tasks
+  3. Search / Filter Tasks
+  4. Update Task / Mark Completed
+  5. Delete Task
+  6. Run Productivity Analytics & Insights (Pandas)
+  7. Generate Visual Charts (Matplotlib)
+  8. Export CSV / Load Sample Dataset
+  0. Save & Exit
+------------------------------------------------------
+Select an option (0-8): All changes saved to 'C:\Users\Admin\AppData\Local\Temp\err_trace_tasks.json'. Goodbye!

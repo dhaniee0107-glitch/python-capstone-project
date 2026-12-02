@@ -1,0 +1,45 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Admin\.gemini\antigravity\scratch\productivity-capstone\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Admin\.gemini\antigravity\scratch\productivity-capstone
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 35 items
+
+tests/test_analytics_charts.py::test_empty_task_list_raises_analytics_error PASSED [  2%]
+tests/test_analytics_charts.py::test_sample_dataset_analytics_and_charts PASSED [  5%]
+tests/test_cli_flow.py::test_cli_interactive_valid_and_invalid_inputs PASSED [  8%]
+tests/test_cli_flow.py::test_cli_demo_flag PASSED                        [ 11%]
+tests/test_manager.py::test_add_duplicate_and_get_missing PASSED         [ 14%]
+tests/test_manager.py::test_update_and_complete_task PASSED              [ 17%]
+tests/test_manager.py::test_delete_task PASSED                           [ 20%]
+tests/test_manager.py::test_search_and_sort PASSED                       [ 22%]
+tests/test_models_validation.py::test_valid_task_normalization PASSED    [ 25%]
+tests/test_models_validation.py::test_title_boundary_valid[3] PASSED     [ 28%]
+tests/test_models_validation.py::test_title_boundary_valid[120] PASSED   [ 31%]
+tests/test_models_validation.py::test_title_boundary_invalid[] PASSED    [ 34%]
+tests/test_models_validation.py::test_title_boundary_invalid[  ] PASSED  [ 37%]
+tests/test_models_validation.py::test_title_boundary_invalid[AB] PASSED  [ 40%]
+tests/test_models_validation.py::test_title_boundary_invalid[bad_title3] PASSED [ 42%]
+tests/test_models_validation.py::test_estimated_hours_boundary_valid[0.25] PASSED [ 45%]
+tests/test_models_validation.py::test_estimated_hours_boundary_valid[200.0] PASSED [ 48%]
+tests/test_models_validation.py::test_estimated_hours_invalid[0.0] PASSED [ 51%]
+tests/test_models_validation.py::test_estimated_hours_invalid[0.24] PASSED [ 54%]
+tests/test_models_validation.py::test_estimated_hours_invalid[-1.5] PASSED [ 57%]
+tests/test_models_validation.py::test_estimated_hours_invalid[200.01] PASSED [ 60%]
+tests/test_models_validation.py::test_estimated_hours_invalid[not-a-number] PASSED [ 62%]
+tests/test_models_validation.py::test_estimated_hours_invalid[True] PASSED [ 65%]
+tests/test_models_validation.py::test_estimated_hours_invalid[nan] PASSED [ 68%]
+tests/test_models_validation.py::test_actual_hours_invalid[-0.01] PASSED [ 71%]
+tests/test_models_validation.py::test_actual_hours_invalid[500.01] PASSED [ 74%]
+tests/test_models_validation.py::test_actual_hours_invalid[abc] PASSED   [ 77%]
+tests/test_models_validation.py::test_invalid_category_priority_status PASSED [ 80%]
+tests/test_models_validation.py::test_date_validation_and_leap_year_boundary PASSED [ 82%]
+tests/test_models_validation.py::test_urgency_scoring_rules PASSED       [ 85%]
+tests/test_storage.py::test_json_save_load_and_backup PASSED             [ 88%]
+tests/test_storage.py::test_corrupted_json_raises_storage_error PASSED   [ 91%]
+tests/test_storage.py::test_duplicate_id_in_json_raises_storage_error PASSED [ 94%]
+tests/test_storage.py::test_csv_export_and_import_roundtrip PASSED       [ 97%]
+tests/test_storage.py::test_csv_missing_or_invalid_headers PASSED        [100%]
+
+============================= 35 passed in 4.91s ==============================

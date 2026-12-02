@@ -1,0 +1,26 @@
+task_id,title,description,category,priority,status,created_at,due_date,completed_at,estimated_hours,actual_hours,tags
+TSK-001,Define Capstone System Architecture,"Draft Phase 1 schema, priority rules, and modular package plan.",Project,Critical,Completed,2026-11-10,2026-11-12,2026-11-12,3.0,2.75,capstone;design
+TSK-002,Review Python Dataclasses & Type Hints,Refresh Python 3.12 dataclasses and pathlib best practices.,Study,Medium,Completed,2026-11-11,2026-11-14,2026-11-13,2.0,1.5,python;reading
+TSK-003,Implement JSON & CSV Storage Layer,Build atomic file persistence with backup creation.,Project,High,Completed,2026-11-13,2026-11-16,2026-11-17,4.0,5.25,storage;json;csv
+TSK-004,Prepare Sprint Status Deck,Summarize weekly milestones for team sync.,Work,High,Completed,2026-11-14,2026-11-16,2026-11-16,2.5,2.5,slides;weekly
+TSK-005,Morning 5km Cardio Run,Track stamina and recovery pace.,Health,Medium,Completed,2026-11-15,2026-11-15,2026-11-15,1.0,0.9,fitness;cardio
+TSK-006,Reconcile Monthly Expense Sheet,Categorize November bank statements and receipts.,Finance,High,Completed,2026-11-16,2026-11-19,2026-11-18,1.5,1.75,budget;monthly
+TSK-007,Build TaskManager CRUD Service,"Implement add, update, delete, search, and urgency sorting.",Project,Critical,Completed,2026-11-17,2026-11-20,2026-11-20,5.0,5.5,backend;crud
+TSK-008,Pandas GroupBy & Time Series Practice,Work through aggregation exercises for analytics module.,Study,Medium,Completed,2026-11-18,2026-11-21,2026-11-22,2.5,3.25,pandas;analytics
+TSK-009,Client API Integration Bugfix,Resolve pagination timeout on reporting endpoint.,Work,Critical,Completed,2026-11-19,2026-11-21,2026-11-21,3.5,4.25,api;bugfix
+TSK-010,Organize Home Desk & Cables,Declutter workspace and label power adapters.,Personal,Low,Completed,2026-11-20,2026-11-23,2026-11-22,1.5,1.25,home;organization
+TSK-011,Implement Pandas Analytics Engine,"Compute KPIs, category stats, daily trends, and insights.",Project,High,Completed,2026-11-21,2026-11-25,2026-11-25,4.5,4.75,pandas;kpi
+TSK-012,Annual Dental Checkup,Routine morning dental cleaning appointment.,Health,Medium,Completed,2026-11-22,2026-11-26,2026-11-26,1.5,1.5,health;appointment
+TSK-013,Pay Utility & Internet Bills,Clear November electricity and broadband invoices.,Finance,High,Completed,2026-11-23,2026-11-25,2026-11-24,0.5,0.5,bills;finance
+TSK-014,Create Matplotlib Chart Suite,Generate 4 labelled PNG charts for completion and hours.,Project,High,Completed,2026-11-24,2026-11-28,2026-11-29,3.5,4.5,matplotlib;charts
+TSK-015,Complete Statistics Mock Quiz,Timed practice test on variance and regression.,Study,High,Completed,2026-11-25,2026-11-28,2026-11-28,2.0,2.25,exam;statistics
+TSK-016,Code Review for Auth Module,Review pull request #142 and verify unit tests.,Work,High,Completed,2026-11-26,2026-11-29,2026-11-29,2.0,1.75,review;team
+TSK-017,Renew Old Streaming Subscription,Decided not to renew unused media plan.,Personal,Low,Cancelled,2026-11-24,2026-11-30,,0.5,0.0,subscription
+TSK-018,Submit Quarterly Tax Estimate,Verify deductions and upload quarterly form.,Finance,Critical,In Progress,2026-11-25,2026-11-30,,2.5,1.0,tax;deadline
+TSK-019,Draft Automated Pytest Suite,"Write boundary, invalid input, and CLI flow tests.",Project,Critical,In Progress,2026-11-28,2026-12-02,,4.0,2.5,pytest;testing
+TSK-020,Read Chapter 7: Software Testing,Annotate equivalence partitioning & boundary testing notes.,Study,Medium,Pending,2026-11-27,2026-12-01,,2.0,0.0,testing;notes
+TSK-021,Optimize SQL Dashboard Query,Add composite index to reduce report latency below 300ms.,Work,High,In Progress,2026-11-29,2026-12-03,,3.0,1.25,sql;performance
+TSK-022,Evening Strength Training Session,45-minute full-body resistance workout.,Health,Medium,Pending,2026-11-30,2026-12-03,,1.0,0.0,workout;health
+TSK-023,Grocery & Meal Prep Shopping,Restock fresh produce and weekly pantry staples.,Personal,Low,Pending,2026-12-01,2026-12-04,,1.5,0.0,groceries;errands
+TSK-024,Publish Capstone Repository to GitHub,"Verify README, charts, traces, and push final commit.",Project,High,Pending,2026-12-01,2026-12-05,,1.5,0.0,git;github;release
+TSK-025,Finalize Capstone Presentation Slides,Add chart screenshots and Phase 4 test evidence.,Project,High,Completed,2026-12-02,2026-12-02,2026-12-02,2.5,2.25,capstone;presentation
